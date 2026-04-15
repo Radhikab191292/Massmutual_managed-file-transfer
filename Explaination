@@ -1,24 +1,27 @@
-✅ 🎤 Perfect Answer (Tell this confidently)
+✅ 🎤 Final Complete Answer (Nothing Missed)
 
-“During my internship at MassMutual Global Services India, I worked in the Technology Operations team, specifically in the Middleware and Tools team as a Managed File Transfer (MFT) Intern.
+“During my internship at MassMutual Global Services India, I worked as a Managed File Transfer Intern in the Technology Operations team, specifically in the Middleware and Tools team.
 
-My primary responsibility was supporting a major modernization project, where we migrated file transfer processes from on-premise systems using IBM Sterling File Gateway to the cloud-based Axway Cloud.
+I was part of a major modernization project, where we migrated file transfer processes from on-premise systems using IBM Sterling File Gateway to the cloud platform Axway Cloud.
 
-In this project, I:
+As part of this project, I:
 
-Collected and analyzed source system details like server name, port, encryption keys, and destination configurations
-Helped in migrating file transfer flows securely to the cloud
-Created and validated subscriptions in Axway to ensure proper data movement
-Performed end-to-end testing to confirm successful file transfers
+Collected and validated source and destination details such as server names, ports, encryption keys, and file flow configurations
+Worked on creating, validating, and activating subscriptions in Axway to enable secure file transfers
+Performed end-to-end validation to ensure files were successfully moving from source to destination
 
-Along with this, I also worked as part of the L2 support team, where I:
+In my day-to-day activities, I:
 
-Handled ServiceNow tickets and resolved file transfer issues
+Monitored file transfers and analyzed failed jobs by checking logs to identify root causes
+Manually triggered file transfers after resolving issues to ensure successful delivery
+Configured file schedules and timestamps to automate file movement based on business requirements
+
+I worked in both QA and Production environments, where I validated flows in QA and supported live processes in production to ensure smooth operations.
+
+Additionally, I worked as part of the L2 support team, where I:
+
+Handled ServiceNow requests and resolved file transfer-related issues
 Monitored servers to ensure they were up and running
-Coordinated with cross-functional teams through emails and internal communication to resolve issues quickly
+Collaborated and communicated with team members and other teams through emails and discussions for issue resolution and clarifications
 
-This internship helped me gain practical experience in cloud migration, enterprise tools, and real-time issue handling in an MNC environment.”
-
-💡 Short Version (if interviewer wants quick answer)
-
-“I worked as an MFT Intern at MassMutual where I contributed to migrating file transfers from IBM Sterling on-prem servers to Axway Cloud, handled ServiceNow tickets, monitored systems, and supported L2 operations.”
+Overall, this internship gave me hands-on experience in cloud migration, enterprise MFT tools, real-time issue handling, and helped me understand how work is managed in a professional corporate environment.”
